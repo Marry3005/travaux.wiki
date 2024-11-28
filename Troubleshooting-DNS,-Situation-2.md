@@ -1,14 +1,18 @@
 # Identification du problème
 
+le client n'arrive pas à accéder au domaine www.woodytoys.lab
+
+<img width="346" alt="Capture d’écran 2024-11-28 220310" src="https://github.com/user-attachments/assets/ea10ca91-407c-4cd3-afd0-2c06f3cc831b">
+
+
+
 # Collecte des symptômes
 
 # Descritption du problème
 
-<img width="409" alt="image" src="https://github.com/user-attachments/assets/e7dfa7d6-9038-4e60-a76b-0476a4b92d86">
 
-listen-on ne repond que au requête local donc le clien ne peut pas interroger se serveur 
 
 # Proposition de solution
 
-ajouter l'adresse ip du serveur DNS
+
 
