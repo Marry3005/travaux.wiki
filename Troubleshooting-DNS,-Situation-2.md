@@ -8,6 +8,8 @@ le client n'arrive pas à accéder au domaine www.woodytoys.lab
 
 # Collecte des symptômes
 
+. nslookup www.woodytoys.lab, 
+
 # Descritption du problème
 
 
