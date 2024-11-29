@@ -26,3 +26,9 @@ Le client ne sais pas ping www.woodytoys.lab car les zones ne sont pas configure
 
 <img width="408" alt="Capture d’écran 2024-11-29 200054" src="https://github.com/user-attachments/assets/765d0137-2030-4be0-b1e7-8792e0015890">
 
+Après l'ajout on peut voir que le client arrive à ping 
+
+<img width="408" alt="Capture d’écran 2024-11-29 200350" src="https://github.com/user-attachments/assets/4801b2b4-a338-4187-8271-4a528159f1ab">
+
+
+
