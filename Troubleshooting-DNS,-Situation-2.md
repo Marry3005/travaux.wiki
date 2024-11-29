@@ -8,7 +8,12 @@ le client n'arrive pas à accéder au domaine www.woodytoys.lab
 
 # Collecte des symptômes
 
-. nslookup www.woodytoys.lab, 
+. nslookup www.woodytoys.lab, pour examiner l'erreur 
+
+<img width="346" alt="Capture nslookup 2024-11-28 220310" src="https://github.com/user-attachments/assets/6e653cc2-faa2-4187-80ac-36481a9c916c">
+
+
+
 
 # Descritption du problème
 
