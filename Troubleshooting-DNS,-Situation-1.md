@@ -1,22 +1,27 @@
 # Identification du problème
+Tout d'abord on commence par démarrer le serveur DHCP grâce à la commande dhcpd, ainsi que le serveur DNS et SOA grâce à named
 
-<img width="410" alt="Capture client 2024-11-28 154644" src="https://github.com/user-attachments/assets/aa63b1ba-c76b-4517-88a8-b9df0fad48d6">
+Lorsque l'on excécute la commande ping 8.8.8.8 on vois qu'elle fonctionne, ce qui n'est pas le cas lorsque l'on ping www.google.com
 
-Lors de l'exécution du ping, l'accès au site internet n'est pas possible, une erreur nous indique que le nom de domaine www.google.com est temporairement défaillant.
+<img width="408" alt="Capture d’écran 2024-12-03 180525" src="https://github.com/user-attachments/assets/710f6825-c4fb-4c21-bd13-6b20d32ffe77">
+
+
 
 #  Collecte des symptômes
 
-. Pour commencer on effectue, toujours sur la machine client, un nslookup www.google.com, pour identifier le problème et pour pouvoir suivre le chemin de la requête.
+WireShark:
+. Dans la prace wireshark on peut voir que lors du ping www.google.com, le serveur DNS refuse de repondre au requête demander par le client.
+
+<img width="659" alt="Capture d’écran 2024-12-03 171527" src="https://github.com/user-attachments/assets/23d4233c-e906-4e60-9139-0913651038fe">
+
+
+
+. On va effectuer sur la machine direction, un nslookup www.google.com, pour obtenir les informations concernant www.google.com sur le serveur DNS
 
 <img width="413" alt="Capture nslookup 2024-11-28 154732" src="https://github.com/user-attachments/assets/7f5fe989-c4e3-445e-8207-97a5f90ce7ef">
 
-On peut remarquer que le serveur ne peut trouver www.google.com
+Cela signifie que la requête DNS est refuser intentionnellement et qu'il faut donc vérifier la configuration serveur DNS.
 
-. Toujours vérifier que le service DNS BIND est bien lancé, on utile pour cela la commande ps -A
-
-<img width="407" alt="image" src="https://github.com/user-attachments/assets/c8ad6a77-0c8d-408d-a717-aeaff3e55663">
-
-si le service n'est pas lancer on le lancer avec named
 
 .  Sur le résolveur on effectue la commande named-checkconf, pour vérifier les syntaxes du fichier named. On remarque une erreur
 
