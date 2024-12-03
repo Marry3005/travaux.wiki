@@ -63,6 +63,7 @@ signifie que le DNS refuse les requêtes faite par le client.
 
 l'erreur `allow-query-cache did not match` signifie que les requêtes ont été bloquées car elles ne correspondent pas à la config du `allow-query-cache` dans le fichier named.conf. Ce qui signifie qu'il y a une mauvaise configuration d'adresse ip dans le named.conf. Cette mauvaise config pourrais empêcher l'exécution de requêtes recursives
 
+<img width="283" alt="image" src="https://github.com/user-attachments/assets/7618ae49-fa54-449a-a7e0-4d972749e229">
 
 
 . Pour l'erreur `NXDOMAIN`, signifie que le serveur DNS n'a pas trouvé aucun enregistrement PTR correspondant à l'adresse demander.
@@ -80,8 +81,12 @@ Signifie que l'avertissement `forward first;` suggère d'utiliser `forward only;
 
 # Proposition de solution
 
-.
+. Modifier l'ip du allow-recursion.
+
+<img width="275" alt="Capture d’écran option 2024-12-04 002440" src="https://github.com/user-attachments/assets/943d926c-65aa-4ee5-9966-b7367dad2e47">
 
 
+. Ajout du `forward only;` pour pouvoir faire un `dig -x`
 
+<img width="330" alt="Capture d’écran zone2024-12-04 002440" src="https://github.com/user-attachments/assets/62d00fe2-f374-474f-b1a1-f787784fef98">
 
