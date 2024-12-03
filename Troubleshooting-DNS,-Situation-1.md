@@ -2,7 +2,7 @@
 
 <img width="410" alt="Capture client 2024-11-28 154644" src="https://github.com/user-attachments/assets/aa63b1ba-c76b-4517-88a8-b9df0fad48d6">
 
-Lors de l'exécution du ping, l'accès au site internet n'est pas possible, une erreur nous indique que le nom de domaine www.google.com est temporairement défaillant.(REFUSED)
+Lors de l'exécution du ping, l'accès au site internet n'est pas possible, une erreur nous indique que le nom de domaine www.google.com est temporairement défaillant.
 
 #  Collecte des symptômes
 
