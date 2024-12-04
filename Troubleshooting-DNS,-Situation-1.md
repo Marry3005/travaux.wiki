@@ -90,3 +90,16 @@ Signifie que l'avertissement `forward first;` suggère d'utiliser `forward only;
 
 <img width="330" alt="Capture d’écran zone2024-12-04 002440" src="https://github.com/user-attachments/assets/62d00fe2-f374-474f-b1a1-f787784fef98">
 
+# Affichage après correction
+
+Le `ping www.google.com` fonctionne 
+
+<img width="412" alt="Capture d’écran 2024-12-04 140951" src="https://github.com/user-attachments/assets/f199afa6-ac9b-4225-98c2-a6bf201ae5b0">
+
+Ainsi que le `ping www.woodytoys.lab` et le `dig -x`
+
+<img width="407" alt="Capture d’écran 2024-12-04 141112" src="https://github.com/user-attachments/assets/8af3ea18-f7e5-4371-ba11-6b9cf418eb06">
+
+
+
+
