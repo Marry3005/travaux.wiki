@@ -1,7 +1,7 @@
 Voici ma présentation de mon TP 7 et TP 9
 
 fichier excel : 
-[tableau_valeurs_tests_student.xlsx](https://github.com/user-attachments/files/18097317/tableau_valeurs_tests_student.xlsx)
+[test_fraction.xlsx](https://github.com/user-attachments/files/18108998/test_fraction.xlsx)
 
 
 vidéo: tp7 [https://1drv.ms/v/s!AnWtUTP1_NnmsV5pZIa55WHskjEK?e=FxiBHy](https://1drv.ms/v/s!AnWtUTP1_NnmsV5pZIa55WHskjEK?e=FxiBHy)
