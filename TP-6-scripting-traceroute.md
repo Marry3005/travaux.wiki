@@ -1,5 +1,5 @@
 # Commentaire
-Dans la vidéo lorsque le fichier `.txt` ce créer il est en rouge car étant donné que mon code est lier a github, il n'est pas push c'est pour ca qu'il est en rouge. Aussi non une fois push il est en blanc.
+Dans la vidéo lorsque le fichier `.txt` ce créer il est en rouge car étant donné que mon code est lier à github il n'est pas encore push, c'est pour cela qu'il est en rouge. Aussi non une fois push il est en blanc.
 
 J'ai eu quelque problème avec mon Pycharm mais j'ai quand même finis par réussir a le faire fonctionner.
 
