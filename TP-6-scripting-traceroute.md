@@ -4,7 +4,8 @@ Dans la vidéo lorsque le fichier `.txt` ce créer il est en rouge car étant do
 J'ai eu quelque problème avec mon Pycharm mais j'ai quand même finis par réussir a le faire fonctionner.
 
 # Lien vidéo 
-https://1drv.ms/v/s!AnWtUTP1_NnmgaZSoCiDFCiiiHQS7w?e=mdT0rA
+
+https://1drv.ms/v/s!AnWtUTP1_NnmgagyiOAJLWPdn6LOWA?e=bvfKtW
 
 # liens code tp6
 https://github.com/Marry3005/travaux/blob/main/traceroute.py
