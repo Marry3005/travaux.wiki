@@ -7,3 +7,11 @@
 <img width="1514" alt="1 1 animaux" src="https://github.com/user-attachments/assets/be785259-ea50-459f-a8ab-d86d90d1f919" />
 
 # code Python
+
+https://github.com/Marry3005/travaux/blob/main/UML_tp5.py
+
+# Liens vidéo
+
+vidéo modélisation: https://1drv.ms/v/s!AnWtUTP1_NnmgahLyQtsopGMCanR0g?e=FczoEK
+
+vidéo démo code: https://1drv.ms/v/s!AnWtUTP1_NnmgahMqt_3oePqljtjNA?e=LLBfHL
