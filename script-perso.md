@@ -8,6 +8,8 @@ lien vers code:
 
 https://github.com/Marry3005/travaux/tree/main/script_perso
 
-lien vers vidéo démonstratoin:
+lien vers vidéo démonstration:
 
  [https://1drv.ms/v/s!AnWtUTP1_NnmgagcxObDD01snQLBOw?e=EsFev2](https://1drv.ms/v/s!AnWtUTP1_NnmgagcxObDD01snQLBOw?e=EsFev2)
+
+démonstration shell : 
